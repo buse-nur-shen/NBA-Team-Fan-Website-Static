@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Minnesota Timberwolves</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a id="logo" href="home.html"> <img src="images/logo.jpeg" alt="Logo"></a>
+        <div class="navbar">
+            <div class="dropdown">
+                <button class="dropbtn">ROSTER<i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                  <a href="roster.html">TEAM ROSTER</a>
+                  <a href="roster.html">STASTICS</a>
+                  <a href="injuryreport.html">INJURY CLINIC</a>
+                </div>
+              </div>
+            <div class="dropdown">
+                <button class="dropbtn">SCHEDULE<i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                  <a href="schedule.html">23/24 SEASON</a>
+                  <a href="schedule.html">PLAY-OFF SCHEDULE</a>
+                  <a href="schedule.html">ALL STAR WEEKEND</a>
+                </div>
+              </div>
+            <div class="dropdown">
+              <button class="dropbtn">MEDIA<i class="fa fa-caret-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <a href="news.html">NEWS</a>
+                <a href="news.html">INTERVIEWS</a>
+                <a href="media.html">VIDEOS</a>
+                <a href="media.html">PHOTOS</a>
+              </div>
+            </div>
+            <a href="sponsors.html">SPONSORS</a>
+            <a href="#">TICKETS</a>
+            <a href="store.html">STORE</a>
+            <div class="social-media">
+                <a href="https://www.instagram.com/timberwolves/?hl=en"><img src="images/insta.png" alt="Instagram"></a>
+                <a href="https://x.com/Timberwolves"><img src="images/xlogo.png" alt="X"></a>
+                <a href="https://www.youtube.com/channel/UCXWDN5NKVFgnPt25CMh98Cg"><img src="images/ytlogo.png" alt="YouTube"></a>
+                <a href="https://www.tiktok.com/@timberwolves?lang=en"><img src="images/tiktok-round-white-icon.png" alt="TikTok"></a>
+            </div>
+          </div>
+    </header>
+    <main>
+        <section>
+            <h1 id="title">Contact Us</h1>
+            <div class="contact-form">
+                <form id="comment-form" action="#" method="post" onsubmit="return validateForm()">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                    <input type="submit" value="Submit">
+                </form>
+                <div id="preview"></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div id="footer">
+            <p id="box1">Copyright &copy; 2024 Minnesota Timberwolves</p>
+            <div id="box2">
+                <h1>Contact Details</h1>
+                <p>Buse Nur Shen - 3135928 - <a id="link" href="mailto:busenur.shen@student.griffith.ie">busenur.shen@student.griffith.ie</a></p>
+                <p>Max Tyndall - 3146521 - <a id="link" href="mailto:CurleyTyndall.max@student.griffith.ie">CurleyTyndall.max@student.griffith.ie</a></p>
+                <p>Stephen Handbridge - 3136415 - <a id="link" href="mailto:Stephen.handbringe@student.griffith.ie">Stephen.handbringe@student.griffith.ie</a></p>
+            </div>
+            <div id="box3">
+                <a id="about" href="aboutUs.html"><b>About Us</b></a>
+                <a id="contact" href="contactUs.html"><b>Contact Us</b></a>
+            </div>          </div>
+    </footer>
+    <script src="twolves.js"></script>
+</body>
+</html>
